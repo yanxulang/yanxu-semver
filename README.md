@@ -2,6 +2,14 @@
 
 言版（`yanxu-semver`）是言序生态的纯言序语义版本库，实现 SemVer 2.0.0 的严格解析与优先级比较，并提供常用版本范围匹配。
 
+## 安装
+
+使用言包添加到当前项目：
+
+```sh
+yanbao add 言版 --git https://github.com/yanxulang/yanxu-semver.git --version '^0.1'
+```
+
 ```yanxu
 引「包:言版」为 言版；
 
